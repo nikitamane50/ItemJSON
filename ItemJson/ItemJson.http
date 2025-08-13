@@ -1,0 +1,6 @@
+@ItemJson_HostAddress = http://localhost:5007
+
+GET {{ItemJson_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
